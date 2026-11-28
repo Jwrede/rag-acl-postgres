@@ -1,0 +1,22 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "In the calibration meeting, at most 13 percent of a department's employees may be rated 5.",
+  "citations": [
+   {
+    "chunk_id": "calibration-guidelines#1",
+    "quote": "at most 13 percent of the employees of a department may be rated 5"
+   }
+  ]
+ },
+ "cost_usd": 0.00010506000000000001,
+ "duration_ms": 1964,
+ "wall_ms": 4353,
+ "attempts": 1,
+ "key": "cec58b6cb0f665dc"
+}

@@ -1,0 +1,22 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "Passwords must have at least 14 characters.",
+  "citations": [
+   {
+    "chunk_id": "it-security-basics#1",
+    "quote": "Passwords must have at least 14 characters."
+   }
+  ]
+ },
+ "cost_usd": 0.0044943,
+ "duration_ms": 2461,
+ "wall_ms": 4612,
+ "attempts": 1,
+ "key": "29a8bbebacaefc58"
+}

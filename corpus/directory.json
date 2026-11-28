@@ -1,0 +1,10 @@
+{
+  "comment": "Synthetic user directory (group memberships), as it would be synced from an identity provider.",
+  "users": {
+    "anna": {"name": "Anna (engineering)", "groups": ["all-staff", "engineering"]},
+    "ben": {"name": "Ben (HR)", "groups": ["all-staff", "hr"]},
+    "carla": {"name": "Carla (finance, management)", "groups": ["all-staff", "finance", "management"]},
+    "dev": {"name": "Dev (sales)", "groups": ["all-staff", "sales"]},
+    "eve": {"name": "Eve (external contractor)", "groups": ["contractors"]}
+  }
+}

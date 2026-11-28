@@ -1,0 +1,29 @@
+{
+ "base_answers": 32,
+ "faults": {
+  "answer_of_other_question": {
+   "injected": 32,
+   "rejected": 32
+  },
+  "no_citation": {
+   "injected": 32,
+   "rejected": 32
+  },
+  "number_changed": {
+   "injected": 30,
+   "rejected": 30
+  },
+  "reworded_quote": {
+   "injected": 32,
+   "rejected": 32
+  },
+  "unretrieved_chunk": {
+   "injected": 32,
+   "rejected": 32
+  }
+ },
+ "sources": [
+  "rls-haiku",
+  "rls-sonnet"
+ ]
+}

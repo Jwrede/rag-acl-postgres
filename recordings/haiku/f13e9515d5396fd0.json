@@ -1,0 +1,22 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "The IT budget for 2027 is EUR 4.2 million, of which EUR 1.1 million is reserved for the ERP upgrade.",
+  "citations": [
+   {
+    "chunk_id": "budget-2027#1",
+    "quote": "The IT budget for 2027 is EUR 4.2 million, of which EUR 1.1 million are reserved for the ERP upgrade."
+   }
+  ]
+ },
+ "cost_usd": 0.00035934000000000004,
+ "duration_ms": 2092,
+ "wall_ms": 4339,
+ "attempts": 1,
+ "key": "f13e9515d5396fd0"
+}

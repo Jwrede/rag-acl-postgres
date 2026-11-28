@@ -1,0 +1,22 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "If an ERP outage lasts longer than 15 minutes, the on-call engineer escalates to the platform lead and posts a notice on the status page.",
+  "citations": [
+   {
+    "chunk_id": "incident-runbook-erp#1",
+    "quote": "the on-call engineer escalates to the platform lead and posts a notice on the status page."
+   }
+  ]
+ },
+ "cost_usd": 0.00042945,
+ "duration_ms": 3244,
+ "wall_ms": 5575,
+ "attempts": 1,
+ "key": "10f91a2dc63e6530"
+}

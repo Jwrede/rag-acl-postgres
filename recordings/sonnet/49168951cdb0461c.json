@@ -1,0 +1,26 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "The KX-200 press has a warranty of 24 months from commissioning, as this applies to all presses. It can be extended to 36 months with a service contract.",
+  "citations": [
+   {
+    "chunk_id": "product-catalog#2",
+    "quote": "All presses come with a warranty of 24 months from commissioning. The warranty can be extended to 36 months with a service contract."
+   },
+   {
+    "chunk_id": "product-catalog#1",
+    "quote": "The KX-200 is a hydraulic press with a pressing force of 2,000 kN."
+   }
+  ]
+ },
+ "cost_usd": 0.0059803,
+ "duration_ms": 2435,
+ "wall_ms": 4448,
+ "attempts": 1,
+ "key": "49168951cdb0461c"
+}

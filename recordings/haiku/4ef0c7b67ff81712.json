@@ -1,0 +1,22 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "Revenue in Q3 2026 was EUR 38.6 million. The source is an internal document marked as not yet published.",
+  "citations": [
+   {
+    "chunk_id": "quarterly-results-q3-2026#1",
+    "quote": "Revenue in Q3 2026 was EUR 38.6 million."
+   }
+  ]
+ },
+ "cost_usd": 0.00037675,
+ "duration_ms": 2383,
+ "wall_ms": 5286,
+ "attempts": 1,
+ "key": "4ef0c7b67ff81712"
+}

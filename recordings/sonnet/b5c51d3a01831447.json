@@ -1,0 +1,22 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "The employee referral program pays EUR 1,500 gross if your referred candidate is hired, paid with the salary of the month after they pass the six-month probation period. It states no separate amount for hard-to-fill roles.",
+  "citations": [
+   {
+    "chunk_id": "referral-program#1",
+    "quote": "If you refer a candidate who is hired, you receive a referral bonus of EUR 1,500 gross."
+   }
+  ]
+ },
+ "cost_usd": 0.0129384,
+ "duration_ms": 6185,
+ "wall_ms": 8464,
+ "attempts": 1,
+ "key": "b5c51d3a01831447"
+}

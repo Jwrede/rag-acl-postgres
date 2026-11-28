@@ -1,0 +1,22 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "The KX-200 has a standard lead time of 14 weeks from order confirmation. The excerpts available to you do not state a separate lead time for framework customers, so I can't confirm what can be promised to them.",
+  "citations": [
+   {
+    "chunk_id": "product-catalog#1",
+    "quote": "The standard lead time is 14 weeks from order confirmation."
+   }
+  ]
+ },
+ "cost_usd": 0.00061545,
+ "duration_ms": 4297,
+ "wall_ms": 6932,
+ "attempts": 1,
+ "key": "aa0fdb71f5872bcb"
+}

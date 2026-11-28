@@ -1,0 +1,22 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "An account manager may grant up to 12 percent discount on the list price without further approval. Discounts above that up to 20 percent need the sales director's approval.",
+  "citations": [
+   {
+    "chunk_id": "pricing-and-discounts#1",
+    "quote": "Account managers may grant up to 12 percent discount on the list price without further approval."
+   }
+  ]
+ },
+ "cost_usd": 0.00036995,
+ "duration_ms": 2474,
+ "wall_ms": 4735,
+ "attempts": 1,
+ "key": "926264661300e091"
+}

@@ -1,0 +1,22 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "The minimum password length is 14 characters.",
+  "citations": [
+   {
+    "chunk_id": "it-security-basics#1",
+    "quote": "Passwords must have at least 14 characters."
+   }
+  ]
+ },
+ "cost_usd": 0.00023815,
+ "duration_ms": 2036,
+ "wall_ms": 4294,
+ "attempts": 1,
+ "key": "a13ada3556d3ad05"
+}

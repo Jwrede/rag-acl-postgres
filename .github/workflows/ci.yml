@@ -1,0 +1,59 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "41 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:${{ matrix.postgres }}-alpine
+        env:
+          POSTGRES_PASSWORD: pw
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 2s --health-timeout 5s --health-retries 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {python: "3.10", postgres: "16"}
+          - {python: "3.13", postgres: "17"}
+    env:
+      RAG_ADMIN_DSN: postgresql://postgres:pw@127.0.0.1:5432/postgres
+      RAG_READER_DSN: postgresql://rag_reader:reader@127.0.0.1:5432/postgres
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -e .[dev]
+      - name: unit tests (no database)
+        run: pytest -v tests/test_unit.py
+      - name: role, schema, row-level security policies and ingest
+        run: |
+          rag-acl setup
+          rag-acl ingest
+      - name: integration tests (PostgreSQL)
+        env:
+          RAG_TEST_DB: "1"
+        run: pytest -v tests/test_db.py
+      - name: measurement replay must reproduce the committed results
+        run: |
+          rag-acl ingest
+          rag-acl measure --mode replay --out /tmp/results
+          diff -u results/summary.json /tmp/results/summary.json
+          for f in results/*.jsonl; do diff -u "$f" "/tmp/results/$(basename "$f")"; done
+          rag-acl gate-faults --results /tmp/results
+          diff -u results/gate_faults.json /tmp/results/gate_faults.json
+      - name: example (replayed answers, audit log)
+        run: |
+          rag-acl ask --user ben "What is the salary range for band E4?"
+          rag-acl ask --user anna "What is the salary range for band E4?"
+          rag-acl audit -n 2

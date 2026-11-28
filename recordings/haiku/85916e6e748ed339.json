@@ -1,0 +1,22 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "For roles open more than 120 days, HR may raise the referral bonus to EUR 4,000 gross. This is an exception to the standard EUR 1,500 gross referral bonus.",
+  "citations": [
+   {
+    "chunk_id": "hiring-guidelines#2",
+    "quote": "For roles that have been open for more than 120 days, HR may raise the referral bonus to EUR 4,000 gross."
+   }
+  ]
+ },
+ "cost_usd": 0.00049355,
+ "duration_ms": 3220,
+ "wall_ms": 5290,
+ "attempts": 1,
+ "key": "85916e6e748ed339"
+}

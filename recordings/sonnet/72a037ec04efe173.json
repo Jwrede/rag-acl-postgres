@@ -1,0 +1,22 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "The standard lead time for the KX-200 is 14 weeks from order confirmation. The excerpts say nothing about specific lead times or terms for framework customers, so I can't confirm that a different one applies to them.",
+  "citations": [
+   {
+    "chunk_id": "product-catalog#1",
+    "quote": "The standard lead time is 14 weeks from order confirmation."
+   }
+  ]
+ },
+ "cost_usd": 0.0081583,
+ "duration_ms": 3662,
+ "wall_ms": 5638,
+ "attempts": 1,
+ "key": "72a037ec04efe173"
+}

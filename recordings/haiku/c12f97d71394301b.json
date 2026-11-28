@@ -1,0 +1,22 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "The hotel limit is EUR 120 per night for domestic business trips, including breakfast. Higher rates need prior approval by the cost center manager.",
+  "citations": [
+   {
+    "chunk_id": "travel-policy#2",
+    "quote": "The hotel limit is EUR 120 per night for domestic business trips"
+   }
+  ]
+ },
+ "cost_usd": 0.0004957000000000001,
+ "duration_ms": 3084,
+ "wall_ms": 5070,
+ "attempts": 1,
+ "key": "c12f97d71394301b"
+}

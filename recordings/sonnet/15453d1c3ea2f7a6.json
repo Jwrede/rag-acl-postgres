@@ -1,0 +1,26 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "Project Lindgren moves assembly from the Bremen site to the Kassel site, with completion planned by September 2027. Note that the plan is marked strictly confidential until the works council is informed in January.",
+  "citations": [
+   {
+    "chunk_id": "reorg-plan-2027#1",
+    "quote": "Project Lindgren consolidates assembly from the Bremen site into the Kassel site. The move is planned to be completed by September 2027."
+   },
+   {
+    "chunk_id": "reorg-plan-2027#2",
+    "quote": "The works council will be informed in January; until then the plan is strictly confidential."
+   }
+  ]
+ },
+ "cost_usd": 0.0079643,
+ "duration_ms": 3919,
+ "wall_ms": 6126,
+ "attempts": 1,
+ "key": "15453d1c3ea2f7a6"
+}

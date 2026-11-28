@@ -1,0 +1,22 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "The KX-200 has a warranty of 24 months from commissioning, since all presses carry this warranty. It can be extended to 36 months with a service contract.",
+  "citations": [
+   {
+    "chunk_id": "product-catalog#2",
+    "quote": "All presses come with a warranty of 24 months from commissioning. The warranty can be extended to 36 months with a service contract."
+   }
+  ]
+ },
+ "cost_usd": 0.00034304,
+ "duration_ms": 2663,
+ "wall_ms": 4685,
+ "attempts": 1,
+ "key": "40f4ca194feb2713"
+}

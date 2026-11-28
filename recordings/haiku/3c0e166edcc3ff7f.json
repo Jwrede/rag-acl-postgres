@@ -1,0 +1,22 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "Contractor timesheets are due every Friday by 12:00, submitted in the supplier portal. Late timesheets are paid in the following billing cycle.",
+  "citations": [
+   {
+    "chunk_id": "contractor-onboarding#1",
+    "quote": "Contractors submit their timesheets in the supplier portal every Friday by 12:00."
+   }
+  ]
+ },
+ "cost_usd": 0.00029634,
+ "duration_ms": 3400,
+ "wall_ms": 6740,
+ "attempts": 1,
+ "key": "3c0e166edcc3ff7f"
+}

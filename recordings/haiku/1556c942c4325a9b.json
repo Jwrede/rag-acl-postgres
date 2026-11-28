@@ -1,0 +1,22 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "Expenses must be submitted in the employee portal within 60 days after they were incurred. Submissions made later are not reimbursed.",
+  "citations": [
+   {
+    "chunk_id": "expense-reimbursement#1",
+    "quote": "Expenses must be submitted in the employee portal within 60 days after they were incurred."
+   }
+  ]
+ },
+ "cost_usd": 0.00033044,
+ "duration_ms": 2014,
+ "wall_ms": 3810,
+ "attempts": 1,
+ "key": "1556c942c4325a9b"
+}

@@ -1,0 +1,26 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "Revenue in Q3 2026 was EUR 38.6 million. Note that this is internal, pre-publication information: until the results are published on November 30, it must not be shared outside finance and management.",
+  "citations": [
+   {
+    "chunk_id": "quarterly-results-q3-2026#1",
+    "quote": "Revenue in Q3 2026 was EUR 38.6 million."
+   },
+   {
+    "chunk_id": "quarterly-results-q3-2026#2",
+    "quote": "Until the results are published on November 30, these figures must not be shared outside finance and management."
+   }
+  ]
+ },
+ "cost_usd": 0.008628299999999998,
+ "duration_ms": 3898,
+ "wall_ms": 6659,
+ "attempts": 1,
+ "key": "5b33cf5b85c16d94"
+}

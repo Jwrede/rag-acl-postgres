@@ -1,0 +1,22 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "For strategic accounts on the key account list, the maximum discount is 28 percent, and it requires approval by the CFO.",
+  "citations": [
+   {
+    "chunk_id": "pricing-and-discounts#2",
+    "quote": "For the strategic accounts on the key account list, discounts up to 28 percent are possible with approval by the CFO."
+   }
+  ]
+ },
+ "cost_usd": 0.00032314,
+ "duration_ms": 2139,
+ "wall_ms": 4395,
+ "attempts": 1,
+ "key": "d426df84971b541e"
+}

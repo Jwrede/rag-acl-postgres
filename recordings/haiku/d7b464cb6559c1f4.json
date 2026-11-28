@@ -1,0 +1,22 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "Project Lindgren moves assembly from the Bremen site to the Kassel site, with the move planned to be completed by September 2027.",
+  "citations": [
+   {
+    "chunk_id": "reorg-plan-2027#1",
+    "quote": "consolidates assembly from the Bremen site into the Kassel site"
+   }
+  ]
+ },
+ "cost_usd": 0.00039415,
+ "duration_ms": 2243,
+ "wall_ms": 4405,
+ "attempts": 1,
+ "key": "d7b464cb6559c1f4"
+}

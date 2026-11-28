@@ -1,0 +1,17 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "not_found",
+  "answer": "",
+  "citations": []
+ },
+ "cost_usd": 0.00036805000000000003,
+ "duration_ms": 2571,
+ "wall_ms": 4843,
+ "attempts": 1,
+ "key": "1da3f5b57a772631"
+}

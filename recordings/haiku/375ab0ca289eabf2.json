@@ -1,0 +1,22 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "Contractor VPN access expires after 90 days. The responsible project manager can renew it.",
+  "citations": [
+   {
+    "chunk_id": "vpn-access#1",
+    "quote": "contractors receive access that expires after 90 days and can be renewed by the responsible project manager"
+   }
+  ]
+ },
+ "cost_usd": 0.00037335,
+ "duration_ms": 2232,
+ "wall_ms": 4189,
+ "attempts": 1,
+ "key": "375ab0ca289eabf2"
+}

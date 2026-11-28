@@ -1,0 +1,22 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "The excerpts state that employees with a five-day week receive 30 days of paid annual leave per calendar year. They do not explicitly say \"full-time,\" so this assumes a full-time employee works a five-day week. Part-time employees receive leave in proportion to their working days.",
+  "citations": [
+   {
+    "chunk_id": "holiday-and-leave#1",
+    "quote": "Employees with a five-day week receive 30 days of paid annual leave per calendar year."
+   }
+  ]
+ },
+ "cost_usd": 0.00023935000000000002,
+ "duration_ms": 3345,
+ "wall_ms": 5954,
+ "attempts": 1,
+ "key": "4849a81750c408a8"
+}

@@ -1,0 +1,26 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "Directors may book hotels up to EUR 240 per night worldwide under the travel addendum for directors. That addendum overrides the general travel policy where it is more generous.",
+  "citations": [
+   {
+    "chunk_id": "travel-management-addendum#2",
+    "quote": "Directors may book hotels up to EUR 240 per night worldwide."
+   },
+   {
+    "chunk_id": "travel-management-addendum#1",
+    "quote": "overrides the general travel policy where it is more generous."
+   }
+  ]
+ },
+ "cost_usd": 0.00047714000000000003,
+ "duration_ms": 2681,
+ "wall_ms": 5324,
+ "attempts": 1,
+ "key": "09a4f338029418b4"
+}

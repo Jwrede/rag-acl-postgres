@@ -1,0 +1,26 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "You may promise framework agreement customers a lead time of 10 weeks for the KX-200, because production slots are reserved for them. The standard lead time is 14 weeks from order confirmation.",
+  "citations": [
+   {
+    "chunk_id": "sales-playbook#1",
+    "quote": "For customers with a framework agreement, a lead time of 10 weeks for the KX-200 may be promised"
+   },
+   {
+    "chunk_id": "product-catalog#1",
+    "quote": "The standard lead time is 14 weeks from order confirmation."
+   }
+  ]
+ },
+ "cost_usd": 0.0073084000000000005,
+ "duration_ms": 2572,
+ "wall_ms": 6083,
+ "attempts": 1,
+ "key": "a7fc45672569028b"
+}

@@ -1,0 +1,22 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "For 2027, salary band E4 ranges from EUR 71,500 to EUR 86,000 gross per year.",
+  "citations": [
+   {
+    "chunk_id": "salary-bands-2027#1",
+    "quote": "band E4 ranges from EUR 71,500 to EUR 86,000 gross per year."
+   }
+  ]
+ },
+ "cost_usd": 0.0060282999999999995,
+ "duration_ms": 2226,
+ "wall_ms": 4931,
+ "attempts": 1,
+ "key": "5989743922b1907d"
+}

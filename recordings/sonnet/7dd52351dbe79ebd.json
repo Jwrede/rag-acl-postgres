@@ -1,0 +1,17 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "status": "not_found",
+  "answer": "",
+  "citations": []
+ },
+ "cost_usd": 0.0060424,
+ "duration_ms": 2689,
+ "wall_ms": 4916,
+ "attempts": 1,
+ "key": "7dd52351dbe79ebd"
+}

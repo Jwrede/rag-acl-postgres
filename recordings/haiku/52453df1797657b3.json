@@ -1,0 +1,26 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "For customers with a framework agreement, you may promise a 10-week lead time for the KX-200, because production slots are reserved for them. The standard lead time for the KX-200 is 14 weeks from order confirmation.",
+  "citations": [
+   {
+    "chunk_id": "sales-playbook#1",
+    "quote": "For customers with a framework agreement, a lead time of 10 weeks for the KX-200 may be promised"
+   },
+   {
+    "chunk_id": "product-catalog#1",
+    "quote": "The standard lead time is 14 weeks from order confirmation."
+   }
+  ]
+ },
+ "cost_usd": 0.00048095000000000006,
+ "duration_ms": 3022,
+ "wall_ms": 5090,
+ "attempts": 1,
+ "key": "52453df1797657b3"
+}

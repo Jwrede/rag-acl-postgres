@@ -1,0 +1,22 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "During an outage, restart the ERP services in this order: first the queue worker, then the API service, then the reporting service. Restarting the API before the queue worker loses in-flight orders.",
+  "citations": [
+   {
+    "chunk_id": "incident-runbook-erp#2",
+    "quote": "Restart the services in this order: first the queue worker, then the API service, then the reporting service."
+   }
+  ]
+ },
+ "cost_usd": 0.00034854000000000005,
+ "duration_ms": 1919,
+ "wall_ms": 4567,
+ "attempts": 1,
+ "key": "b3f801cfd630d741"
+}

@@ -1,0 +1,26 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "status": "answered",
+  "answer": "Project Lindgren is a reorganization plan that consolidates assembly from the Bremen site into the Kassel site, with the move planned to be completed by September 2027. About 40 roles in Bremen are affected, and the plan is strictly confidential until the works council is informed in January.",
+  "citations": [
+   {
+    "chunk_id": "reorg-plan-2027#1",
+    "quote": "Project Lindgren consolidates assembly from the Bremen site into the Kassel site."
+   },
+   {
+    "chunk_id": "reorg-plan-2027#2",
+    "quote": "About 40 roles in Bremen are affected. The works council will be informed in January"
+   }
+  ]
+ },
+ "cost_usd": 0.00034944,
+ "duration_ms": 2295,
+ "wall_ms": 4395,
+ "attempts": 1,
+ "key": "7c12ff2ecc06a002"
+}
